@@ -1,0 +1,7 @@
+{
+  "name": "omp-agentmemory-pause",
+  "version": "0.1.0",
+  "description": "Pause AgentMemory for one OMP chat only.",
+  "private": true,
+  "type": "module"
+}

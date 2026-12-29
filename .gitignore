@@ -1,0 +1,4 @@
+.env
+*.log
+*.tgz
+node_modules/
